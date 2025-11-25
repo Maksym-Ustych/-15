@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ustich\\Desktop\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\3 \u041A\u0423\u0420\u0421\\\u041E\u0431\u0027\u0454\u043A\u0442\u043D\u043E \u043E\u0440\u0456\u0454\u043D\u0442\u043E\u0432\u0430\u043D\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u043D\u0430 01.12.2025\\OOP_Task15_Part2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FDD914CA-AB1B-4D8B-90B0-EB766092B7AB}|OOP_Task15_Part2\\OOP_Task15_Part2.vcxproj|C:\\Users\\Ustich\\Desktop\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\3 \u041A\u0423\u0420\u0421\\\u041E\u0431\u0027\u0454\u043A\u0442\u043D\u043E \u043E\u0440\u0456\u0454\u043D\u0442\u043E\u0432\u0430\u043D\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u043D\u0430 01.12.2025\\OOP_Task15_Part2\\OOP_Task15_Part2\\OOP_Task15_Part2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FDD914CA-AB1B-4D8B-90B0-EB766092B7AB}|OOP_Task15_Part2\\OOP_Task15_Part2.vcxproj|solutionrelative:OOP_Task15_Part2\\OOP_Task15_Part2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDD914CA-AB1B-4D8B-90B0-EB766092B7AB}|OOP_Task15_Part2\\OOP_Task15_Part2.vcxproj|C:\\Users\\Ustich\\Desktop\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\3 \u041A\u0423\u0420\u0421\\\u041E\u0431\u0027\u0454\u043A\u0442\u043D\u043E \u043E\u0440\u0456\u0454\u043D\u0442\u043E\u0432\u0430\u043D\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u043D\u0430 01.12.2025\\OOP_Task15_Part2\\OOP_Task15_Part2\\MobilePhone.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FDD914CA-AB1B-4D8B-90B0-EB766092B7AB}|OOP_Task15_Part2\\OOP_Task15_Part2.vcxproj|solutionrelative:OOP_Task15_Part2\\MobilePhone.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDD914CA-AB1B-4D8B-90B0-EB766092B7AB}|OOP_Task15_Part2\\OOP_Task15_Part2.vcxproj|C:\\Users\\Ustich\\Desktop\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\3 \u041A\u0423\u0420\u0421\\\u041E\u0431\u0027\u0454\u043A\u0442\u043D\u043E \u043E\u0440\u0456\u0454\u043D\u0442\u043E\u0432\u0430\u043D\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u043D\u0430 01.12.2025\\OOP_Task15_Part2\\OOP_Task15_Part2\\MobilePhone.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FDD914CA-AB1B-4D8B-90B0-EB766092B7AB}|OOP_Task15_Part2\\OOP_Task15_Part2.vcxproj|solutionrelative:OOP_Task15_Part2\\MobilePhone.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDD914CA-AB1B-4D8B-90B0-EB766092B7AB}|OOP_Task15_Part2\\OOP_Task15_Part2.vcxproj|C:\\Users\\Ustich\\Desktop\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\3 \u041A\u0423\u0420\u0421\\\u041E\u0431\u0027\u0454\u043A\u0442\u043D\u043E \u043E\u0440\u0456\u0454\u043D\u0442\u043E\u0432\u0430\u043D\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u043D\u0430 01.12.2025\\OOP_Task15_Part2\\OOP_Task15_Part2\\DigitalDevice.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FDD914CA-AB1B-4D8B-90B0-EB766092B7AB}|OOP_Task15_Part2\\OOP_Task15_Part2.vcxproj|solutionrelative:OOP_Task15_Part2\\DigitalDevice.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDD914CA-AB1B-4D8B-90B0-EB766092B7AB}|OOP_Task15_Part2\\OOP_Task15_Part2.vcxproj|C:\\Users\\Ustich\\Desktop\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\3 \u041A\u0423\u0420\u0421\\\u041E\u0431\u0027\u0454\u043A\u0442\u043D\u043E \u043E\u0440\u0456\u0454\u043D\u0442\u043E\u0432\u0430\u043D\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u043D\u0430 01.12.2025\\OOP_Task15_Part2\\OOP_Task15_Part2\\DigitalDevice.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FDD914CA-AB1B-4D8B-90B0-EB766092B7AB}|OOP_Task15_Part2\\OOP_Task15_Part2.vcxproj|solutionrelative:OOP_Task15_Part2\\DigitalDevice.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MobilePhone.cpp",
+              "DocumentMoniker": "C:\\Users\\Ustich\\Desktop\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\3 \u041A\u0423\u0420\u0421\\\u041E\u0431\u0027\u0454\u043A\u0442\u043D\u043E \u043E\u0440\u0456\u0454\u043D\u0442\u043E\u0432\u0430\u043D\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u043D\u0430 01.12.2025\\OOP_Task15_Part2\\OOP_Task15_Part2\\MobilePhone.cpp",
+              "RelativeDocumentMoniker": "OOP_Task15_Part2\\MobilePhone.cpp",
+              "ToolTip": "C:\\Users\\Ustich\\Desktop\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\3 \u041A\u0423\u0420\u0421\\\u041E\u0431\u0027\u0454\u043A\u0442\u043D\u043E \u043E\u0440\u0456\u0454\u043D\u0442\u043E\u0432\u0430\u043D\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u043D\u0430 01.12.2025\\OOP_Task15_Part2\\OOP_Task15_Part2\\MobilePhone.cpp",
+              "RelativeToolTip": "OOP_Task15_Part2\\MobilePhone.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-25T18:44:19.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MobilePhone.h",
+              "DocumentMoniker": "C:\\Users\\Ustich\\Desktop\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\3 \u041A\u0423\u0420\u0421\\\u041E\u0431\u0027\u0454\u043A\u0442\u043D\u043E \u043E\u0440\u0456\u0454\u043D\u0442\u043E\u0432\u0430\u043D\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u043D\u0430 01.12.2025\\OOP_Task15_Part2\\OOP_Task15_Part2\\MobilePhone.h",
+              "RelativeDocumentMoniker": "OOP_Task15_Part2\\MobilePhone.h",
+              "ToolTip": "C:\\Users\\Ustich\\Desktop\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\3 \u041A\u0423\u0420\u0421\\\u041E\u0431\u0027\u0454\u043A\u0442\u043D\u043E \u043E\u0440\u0456\u0454\u043D\u0442\u043E\u0432\u0430\u043D\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u043D\u0430 01.12.2025\\OOP_Task15_Part2\\OOP_Task15_Part2\\MobilePhone.h",
+              "RelativeToolTip": "OOP_Task15_Part2\\MobilePhone.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-25T18:44:04.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DigitalDevice.cpp",
+              "DocumentMoniker": "C:\\Users\\Ustich\\Desktop\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\3 \u041A\u0423\u0420\u0421\\\u041E\u0431\u0027\u0454\u043A\u0442\u043D\u043E \u043E\u0440\u0456\u0454\u043D\u0442\u043E\u0432\u0430\u043D\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u043D\u0430 01.12.2025\\OOP_Task15_Part2\\OOP_Task15_Part2\\DigitalDevice.cpp",
+              "RelativeDocumentMoniker": "OOP_Task15_Part2\\DigitalDevice.cpp",
+              "ToolTip": "C:\\Users\\Ustich\\Desktop\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\3 \u041A\u0423\u0420\u0421\\\u041E\u0431\u0027\u0454\u043A\u0442\u043D\u043E \u043E\u0440\u0456\u0454\u043D\u0442\u043E\u0432\u0430\u043D\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u043D\u0430 01.12.2025\\OOP_Task15_Part2\\OOP_Task15_Part2\\DigitalDevice.cpp",
+              "RelativeToolTip": "OOP_Task15_Part2\\DigitalDevice.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-25T18:43:23.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DigitalDevice.h",
+              "DocumentMoniker": "C:\\Users\\Ustich\\Desktop\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\3 \u041A\u0423\u0420\u0421\\\u041E\u0431\u0027\u0454\u043A\u0442\u043D\u043E \u043E\u0440\u0456\u0454\u043D\u0442\u043E\u0432\u0430\u043D\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u043D\u0430 01.12.2025\\OOP_Task15_Part2\\OOP_Task15_Part2\\DigitalDevice.h",
+              "RelativeDocumentMoniker": "OOP_Task15_Part2\\DigitalDevice.h",
+              "ToolTip": "C:\\Users\\Ustich\\Desktop\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\3 \u041A\u0423\u0420\u0421\\\u041E\u0431\u0027\u0454\u043A\u0442\u043D\u043E \u043E\u0440\u0456\u0454\u043D\u0442\u043E\u0432\u0430\u043D\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u043D\u0430 01.12.2025\\OOP_Task15_Part2\\OOP_Task15_Part2\\DigitalDevice.h",
+              "RelativeToolTip": "OOP_Task15_Part2\\DigitalDevice.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-25T18:42:35.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OOP_Task15_Part2.cpp",
+              "DocumentMoniker": "C:\\Users\\Ustich\\Desktop\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\3 \u041A\u0423\u0420\u0421\\\u041E\u0431\u0027\u0454\u043A\u0442\u043D\u043E \u043E\u0440\u0456\u0454\u043D\u0442\u043E\u0432\u0430\u043D\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u043D\u0430 01.12.2025\\OOP_Task15_Part2\\OOP_Task15_Part2\\OOP_Task15_Part2.cpp",
+              "RelativeDocumentMoniker": "OOP_Task15_Part2\\OOP_Task15_Part2.cpp",
+              "ToolTip": "C:\\Users\\Ustich\\Desktop\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\3 \u041A\u0423\u0420\u0421\\\u041E\u0431\u0027\u0454\u043A\u0442\u043D\u043E \u043E\u0440\u0456\u0454\u043D\u0442\u043E\u0432\u0430\u043D\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u043D\u0430 01.12.2025\\OOP_Task15_Part2\\OOP_Task15_Part2\\OOP_Task15_Part2.cpp",
+              "RelativeToolTip": "OOP_Task15_Part2\\OOP_Task15_Part2.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-25T18:41:47.176Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
